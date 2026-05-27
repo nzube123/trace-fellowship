@@ -3,7 +3,7 @@ type FilterBarProps = {
   onSelectFilter: (filter: "ALL" | "VERIFIED" | "PENDING" | "FLAGGED") => void;
 };
 
-const statusOrder: Array<"VERIFIED" | "PENDING" | "FLAGGED"> = ["VERIFIED", "PENDING", "FLAGGED"];
+const ComplianceStatusOrder: Array<"VERIFIED" | "PENDING" | "FLAGGED"> = ["VERIFIED", "PENDING", "FLAGGED"];
 
 export default function FilterBar({ selectedFilter, onSelectFilter }: FilterBarProps) {
   return (
@@ -19,7 +19,7 @@ export default function FilterBar({ selectedFilter, onSelectFilter }: FilterBarP
       >
         All
       </button>
-      {statusOrder.map((status) => (
+      {ComplianceStatusOrder.map((status) => (
         <button
           key={status}
           type="button"

@@ -24,7 +24,6 @@ export default function Dashboard() {
 
       <FarmersGrid selectedFilter={selectedFilter} />
       <div>
-        {/* <ComplianceStatusDashboard /> */}
       </div>
     </div>
   );
